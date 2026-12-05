@@ -6,3 +6,9 @@ resolver = "3"
 package."*".opt-level = "s"
 opt-level = 3
 # rustflags = ["-C", "inline-threshold=1"]
+
+# NoctOS: wayland-backend with illumos support (peer credentials, socket
+# flags), from the sibling cosmic-comp fork checkout as in the other
+# COSMIC forks.
+[patch.crates-io]
+wayland-backend = { path = "../cosmic-comp/noctos-vendor/wayland-backend" }
